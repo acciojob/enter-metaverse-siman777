@@ -1,6 +1,11 @@
-const content = document.querySelector("#status");
 const btn = document.querySelector("#enterBtn");
 
 btn.addEventListener("click", () => {
-  content.innerHTML = "<h1>Entered Metaverse</h1>";
+  const content = document.querySelector("#status");
+  const heading = document.createElement("h1");
+
+  heading.id = "status";
+  heading.textContent = "Entered Metaverse";
+
+  content.replaceWith(heading);
 });
